@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2 align="center">java script</h2>
+    <table border="2" align="center" width="500px">
+        <tr style="color: red;">
+            <td>Date</td>
+            <td>Salary</td>
+            <td>TaxAmount</td>
+            <td>TakeHomeSalary</td>
+        </tr>
+
+        <tr>
+            <td id="txt"></td>
+            <td id="txt1"></td>
+            <td id="txt2"></td>
+            <td id="txt3"></td>
+        </tr>
+
+    </table>
+    <script>
+        let obj = new Date();
+        let date = obj.toLocaleDateString();
+        let salary = prompt("enter your salary");
+
+        if (salary <= 30000) {
+            document.getElementById("txt2").innerHTML = "No tax"
+            document.getElementById("txt3").innerHTML=salary;
+        } else if (salary > 30000 && salary < 50000) {
+            let taxamount = salary * 5 / 100;
+            let takehomesal = salary - taxamount;
+            document.getElementById("txt2").innerHTML = taxamount;
+            document.getElementById("txt3").innerHTML = takehomesal;
+        }
+
+        else if (salary > 50000 && salary < 70000) {
+            let taxamount = salary * 8 / 100;
+            let takehomesal = salary - taxamount;
+            document.getElementById("txt2").innerHTML = taxamount;
+            document.getElementById("txt3").innerHTML = takehomesal;
+        }
+        else if (salary > 70000) {
+            let taxamount = salary * 10 / 100;
+            let takehomesal = salary - taxamount;
+            document.getElementById("txt2").innerHTML = taxamount;
+            document.getElementById("txt3").innerHTML = takehomesal;
+        };
+        document.getElementById("txt1").innerHTML = salary;
+        document.getElementById("txt").innerHTML = date;
+
+
+    </script>
+
+</body>
+
+</html>

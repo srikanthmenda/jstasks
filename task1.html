@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+
+<body>
+    <h2 align="center">Java Script</h2>
+    <table border="2" width="500px" align="center">
+        <tr style="color:red" align="center">
+            <td>Date</td>
+            <td>name</td>
+            <td>age</td>
+            <td>Eligibility</td>
+        </tr>
+        <tr>
+            <td id="txt"></td>
+            <td id="txt1"></td>
+            <td id="txt2"></td>
+            <td id="txt3"></td>
+        </tr>
+    </table>
+    <script>
+        let obj = new Date();
+        let date = obj.toLocaleDateString();
+        let name = prompt("Enter your name");
+        let age = prompt("Enter your age");
+        if (age >= 18) {
+            document.getElementById("txt3").innerHTML = "Eligible For DL"
+        } else {
+            document.getElementById("txt3").innerHTML = "Not Eligible For DL"
+        };
+        document.getElementById("txt").innerHTML = date;
+        document.getElementById("txt1").innerHTML = name;
+        document.getElementById("txt2").innerHTML = age;
+
+
+
+
+    </script>
+
+</body>
+
+</html>
